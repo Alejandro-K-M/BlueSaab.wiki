@@ -2,7 +2,7 @@
 * ## [Pcb](https://github.com/Alejandro-K-M/BlueSaab/wiki/Pcb)
 * ## Firmware
 * ## Function
-* ## [Use](https://github.com/Alejandro-K-M/BlueSaab/wiki/How_To)
-* ## How To
+* ## [How to use](https://github.com/Alejandro-K-M/BlueSaab/wiki/How_To)
 * ## Safety
+* ## Step By Step
 
