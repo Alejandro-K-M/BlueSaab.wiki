@@ -1,4 +1,4 @@
-* ## [home](https://github.com/Alejandro-K-M/BlueSaab/wiki/home)
+* ## [Home](https://github.com/Alejandro-K-M/BlueSaab/wiki/home)
 * ## [Pcb](https://github.com/Alejandro-K-M/BlueSaab/wiki/Pcb)
 * ## Firmware
 * ## Function
