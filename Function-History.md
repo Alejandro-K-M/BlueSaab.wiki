@@ -1,0 +1,2 @@
+BlueSaab is project started by Seth in 2012. Initially Seth used an Arduino type board to connect to the cd changer in the trunk in some Saab vehicles(9-3 and 9-5.
+BlueSaab functions by suing the preexisting cd changer wires. It emulates the cd changer by using the can-buss command that the stock radio would send to the cd changer. It doesn't remove any functionality of the stock radio unless you have the cd changer. 
