@@ -1,1 +1,2 @@
 # Step by Step
+First you need a BlueSaab board you can buy them from one of the various custom pcb manufactures using these [Gerber Files](https://github.com/Alejandro-K-M/BlueSaab/blob/main/blue%20saab%20v6.1%20gerber/blue%20saab%20v6.1%20gerber.zip). You also need the various [components](https://github.com/Alejandro-K-M/BlueSaab/blob/main/BlueSaab%20v6.1%20firmware/BlueSaab_v6_1_BOM.pdf) to populate the board    (i dont have one yet so i dont have more steps)  
